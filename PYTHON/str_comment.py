@@ -1,0 +1,2 @@
+S="""ydewihfyuvbfrhfhyrbfurbhfby"""
+print(S)
